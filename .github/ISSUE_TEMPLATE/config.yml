@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Moody Labs Developer Portal
+    url: https://labs.moodymusic.xyz
+    about: Provision API keys, manage OAuth 2.0 + PKCE apps, and explore Open API docs.
+  - name: Listener & Billing Support
+    url: https://moodymusic.xyz/support
+    about: Get help with subscriptions, playback, or hardware EQ preset questions.
+  - name: Report a Security Vulnerability
+    url: https://github.com/moodymusic-labs/.github/blob/main/SECURITY.md
+    about: Disclose security issues privately — never post vulnerabilities or secrets in public issues.

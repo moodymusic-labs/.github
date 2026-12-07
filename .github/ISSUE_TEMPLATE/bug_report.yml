@@ -1,0 +1,71 @@
+name: Bug Report
+description: Report an issue with a MOODY MUSIC SDK, plugin release, or documentation
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue! Please complete the fields below and confirm you have removed any API keys or tokens before submitting.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Package / Component
+      description: Which MOODY MUSIC package or surface are you using?
+      options:
+        - "@moodymusic/sdk (Moody-SDK)"
+        - "@moodymusic/nodelink-source (MOODY-NODELINK)"
+        - "MOODY-LAVALINK-PLUGIN"
+        - "Labs / Open API (api.moodymusic.xyz)"
+        - "Documentation"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Release Tag / Version
+      description: Exact GitHub Release tag or package version (e.g., v1.0.0)
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Runtime Environment
+      description: Node.js, Java/Lavalink, NodeLink, or OS details
+      placeholder: "Node.js 20.x / Lavalink v4.0.8 / Ubuntu 24.04"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Clear, minimal steps or snippet to reproduce the issue (sanitize all keys/tokens).
+      placeholder: |
+        1. Install release v1.0.0
+        2. Configure X-Moody-Api-Key with placeholder
+        3. Call ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs. Actual Behavior
+      description: Describe what you expected to happen and what occurred instead, including redacted error logs.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: secret_hygiene
+    attributes:
+      label: Secret-Free & Hygiene Checklist
+      options:
+        - label: I have removed all API keys (`mmd_live_*`, `mmd_test_*`), OAuth secrets, bearer tokens, and private URLs from this report.
+          required: true
+        - label: I checked existing issues and the latest GitHub Release notes to confirm this is not already resolved.
+          required: true

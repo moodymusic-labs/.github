@@ -1,0 +1,55 @@
+name: Feature Request
+description: Propose an SDK, plugin, or 10-Band DSP enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to improve the MOODY MUSIC developer ecosystem? Share your proposal below.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Target Component
+      options:
+        - "@moodymusic/sdk (Moody-SDK)"
+        - "@moodymusic/nodelink-source (MOODY-NODELINK)"
+        - "MOODY-LAVALINK-PLUGIN"
+        - "10-Band DSP & Presets API"
+        - "Labs Portal & Documentation"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement & Use Case
+      description: What workflow or integration challenge does this solve?
+      placeholder: "As a developer integrating MOODY MUSIC into..., I want..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / API Behavior
+      description: Describe the desired API method, config option, or DSP behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any workarounds or alternative approaches you evaluated.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: hygiene
+    attributes:
+      label: Pre-Submission Checklist
+      options:
+        - label: This request contains zero API keys, credentials, or confidential data.
+          required: true
