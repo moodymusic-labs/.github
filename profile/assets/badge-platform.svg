@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="189" height="22" viewBox="0 0 189 22" role="img" aria-label="Platform: moodymusic.xyz">
+  <title>Platform: moodymusic.xyz</title>
+  <clipPath id="r">
+    <rect width="189" height="22" rx="4" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="74" height="22" fill="#18181b"/>
+    <rect x="74" width="115" height="22" fill="#7c3aed"/>
+    <rect width="189" height="22" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+  <g fill="#f8fafc" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="37" y="14.5" fill="#e2e8f0" font-weight="600">Platform</text>
+    <text x="131.5" y="14.5" fill="#ffffff" font-weight="700">moodymusic.xyz</text>
+  </g>
+</svg>

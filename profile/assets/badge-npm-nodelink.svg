@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="249" height="22" viewBox="0 0 249 22" role="img" aria-label="npm: @moodymusic/nodelink-source">
+  <title>npm: @moodymusic/nodelink-source</title>
+  <clipPath id="r">
+    <rect width="249" height="22" rx="4" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="44" height="22" fill="#18181b"/>
+    <rect x="44" width="205" height="22" fill="#4f46e5"/>
+    <rect width="249" height="22" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+  <g fill="#f8fafc" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="22" y="14.5" fill="#e2e8f0" font-weight="600">npm</text>
+    <text x="146.5" y="14.5" fill="#ffffff" font-weight="700">@moodymusic/nodelink-source</text>
+  </g>
+</svg>

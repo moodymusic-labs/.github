@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
@@ -9,20 +9,20 @@
 
   <img src="./assets/logo-512.png" alt="MOODY MUSIC Logo" width="76" height="76" />
 
-  <h1>MOODY MUSIC · <code>moodymusic-labs</code></h1>
-  <p><strong>Fits in Every Mood</strong> — Hi-Fi Audio Streaming &amp; Hardware-Aware 10-Band Live DSP Ecosystem</p>
+  <h1>MOODY MUSIC Â· <code>moodymusic-labs</code></h1>
+  <p><strong>Fits in Every Mood</strong> â€” Hi-Fi Audio Streaming &amp; Hardware-Aware 10-Band Live DSP Ecosystem</p>
 
   <p>
-    <a href="https://moodymusic.xyz"><img src="https://img.shields.io/badge/Platform-moodymusic.xyz-7c3aed?style=flat-square" alt="moodymusic.xyz" /></a>
-    <a href="https://player.moodymusic.xyz"><img src="https://img.shields.io/badge/Player-player.moodymusic.xyz-06b6d4?style=flat-square" alt="player.moodymusic.xyz" /></a>
-    <a href="https://labs.moodymusic.xyz"><img src="https://img.shields.io/badge/Developers-labs.moodymusic.xyz-6366f1?style=flat-square" alt="labs.moodymusic.xyz" /></a>
-    <a href="https://github.com/moodymusic-labs/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Security-Policy-10b981?style=flat-square" alt="Security Policy" /></a>
+    <a href="https://moodymusic.xyz"><img src="./assets/badge-platform.svg" alt="moodymusic.xyz" /></a>
+    <a href="https://player.moodymusic.xyz"><img src="./assets/badge-player.svg" alt="player.moodymusic.xyz" /></a>
+    <a href="https://labs.moodymusic.xyz"><img src="./assets/badge-labs.svg" alt="labs.moodymusic.xyz" /></a>
+    <a href="https://github.com/moodymusic-labs/.github/blob/main/SECURITY.md"><img src="./assets/badge-security.svg" alt="Security Policy" /></a>
   </p>
 </div>
 
 ---
 
-**MOODY MUSIC** is an audio streaming platform built around an in-pipeline, zero-latency **10-Band Live DSP Equalizer** (`MoodyLiveDSP`). Rather than relying on OS-level equalizers that are frequently bypassed over Bluetooth A2DP/BLE or external USB-C DACs, Moody Music shapes decoded stereo PCM audio directly inside the playback graph—carrying every gain, sub-bass shelf, and hardware-bound profile cleanly to your output device.
+**MOODY MUSIC** is an audio streaming platform built around an in-pipeline, zero-latency **10-Band Live DSP Equalizer** (`MoodyLiveDSP`). Rather than relying on OS-level equalizers that are frequently bypassed over Bluetooth A2DP/BLE or external USB-C DACs, Moody Music shapes decoded stereo PCM audio directly inside the playback graphâ€”carrying every gain, sub-bass shelf, and hardware-bound profile cleanly to your output device.
 
 `moodymusic-labs` hosts the official developer SDKs, audio node plugins, release distributions, and public community standards for integrating with the **MOODY MUSIC** ecosystem.
 
@@ -36,16 +36,18 @@
       <h3><a href="https://github.com/moodymusic-labs/Moody-SDK">Moody-SDK (<code>@moodymusic/sdk</code>)</a></h3>
       <p>Zero-dependency ESM JavaScript SDK for Node.js 18+ and browsers. Covers Catalog Search, Synced Lyrics, Hardware-Aware 10-Band DSP Presets, OAuth 2.0 + PKCE, and Discord Voice streaming.</p>
       <p>
-        <a href="https://github.com/moodymusic-labs/Moody-SDK"><img src="https://img.shields.io/badge/Repo-Moody--SDK-7c3aed?style=flat-square" alt="Moody-SDK Repo" /></a>
-        <a href="https://github.com/moodymusic-labs/Moody-SDK/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-10b981?style=flat-square" alt="Moody-SDK v1.0.0" /></a>
+        <a href="https://github.com/moodymusic-labs/Moody-SDK"><img src="./assets/badge-repo-sdk.svg" alt="Moody-SDK Repo" /></a>
+        <a href="https://github.com/moodymusic-labs/Moody-SDK/releases/tag/v1.0.0"><img src="./assets/badge-release-v1.svg" alt="Moody-SDK v1.0.0" /></a>
+        <a href="https://www.npmjs.com/package/@moodymusic/sdk"><img src="./assets/badge-npm-sdk.svg" alt="@moodymusic/sdk on npm" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/moodymusic-labs/MOODY-NODELINK">MOODY-NODELINK (<code>@moodymusic/nodelink-source</code>)</a></h3>
       <p>Official NodeLink v4 custom music source plugin powered by <code>api.moodymusic.xyz</code>. Enables NodeLink audio servers to resolve <code>mdsearch:</code>, <code>mdrec:</code>, and canonical player URLs.</p>
       <p>
-        <a href="https://github.com/moodymusic-labs/MOODY-NODELINK"><img src="https://img.shields.io/badge/Repo-MOODY--NODELINK-7c3aed?style=flat-square" alt="MOODY-NODELINK Repo" /></a>
-        <a href="https://github.com/moodymusic-labs/MOODY-NODELINK/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-10b981?style=flat-square" alt="MOODY-NODELINK v1.0.0" /></a>
+        <a href="https://github.com/moodymusic-labs/MOODY-NODELINK"><img src="./assets/badge-repo-nodelink.svg" alt="MOODY-NODELINK Repo" /></a>
+        <a href="https://github.com/moodymusic-labs/MOODY-NODELINK/releases/tag/v1.0.0"><img src="./assets/badge-release-v1.svg" alt="MOODY-NODELINK v1.0.0" /></a>
+        <a href="https://www.npmjs.com/package/@moodymusic/nodelink-source"><img src="./assets/badge-npm-nodelink.svg" alt="@moodymusic/nodelink-source on npm" /></a>
       </p>
     </td>
   </tr>
@@ -54,16 +56,16 @@
       <h3><a href="https://github.com/moodymusic-labs/MOODY-LAVALINK-PLUGIN">MOODY-LAVALINK-PLUGIN</a></h3>
       <p>Official Lavalink v4 Spring Boot <code>AudioSourceManager</code> plugin (<code>sourceName = "moodymusic"</code>) with <code>X-Moody-Api-Key</code> auth, redirect-hardened streaming, and precompiled JAR releases.</p>
       <p>
-        <a href="https://github.com/moodymusic-labs/MOODY-LAVALINK-PLUGIN"><img src="https://img.shields.io/badge/Repo-MOODY--LAVALINK--PLUGIN-7c3aed?style=flat-square" alt="MOODY-LAVALINK-PLUGIN Repo" /></a>
-        <a href="https://github.com/moodymusic-labs/MOODY-LAVALINK-PLUGIN/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-10b981?style=flat-square" alt="MOODY-LAVALINK-PLUGIN v1.0.0" /></a>
+        <a href="https://github.com/moodymusic-labs/MOODY-LAVALINK-PLUGIN"><img src="./assets/badge-repo-lavalink.svg" alt="MOODY-LAVALINK-PLUGIN Repo" /></a>
+        <a href="https://github.com/moodymusic-labs/MOODY-LAVALINK-PLUGIN/releases/tag/v1.0.0"><img src="./assets/badge-release-v1.svg" alt="MOODY-LAVALINK-PLUGIN v1.0.0" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://labs.moodymusic.xyz">Moody Labs Developer Portal</a></h3>
       <p>Provision developer credentials (<code>mmd_live_*</code> / <code>mmd_test_*</code>), configure OAuth 2.0 + PKCE redirect URIs, explore Open API references, and manage partner entitlements.</p>
       <p>
-        <a href="https://labs.moodymusic.xyz"><img src="https://img.shields.io/badge/Portal-labs.moodymusic.xyz-06b6d4?style=flat-square" alt="Moody Labs Portal" /></a>
-        <a href="https://moodymusic.xyz/support"><img src="https://img.shields.io/badge/Support-Help%20Center-6366f1?style=flat-square" alt="Moody Support" /></a>
+        <a href="https://labs.moodymusic.xyz"><img src="./assets/badge-portal.svg" alt="Moody Labs Portal" /></a>
+        <a href="https://moodymusic.xyz/support"><img src="./assets/badge-support.svg" alt="Moody Support" /></a>
       </p>
     </td>
   </tr>
@@ -89,7 +91,7 @@ flowchart LR
 ```
 
 <details>
-<summary><strong>10-Band ISO Parametric Equalizer Specifications (32 Hz – 16 kHz)</strong></summary>
+<summary><strong>10-Band ISO Parametric Equalizer Specifications (32 Hz â€“ 16 kHz)</strong></summary>
 
 <br />
 
@@ -109,7 +111,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><strong>Progressive Custom EQ Preset Quota Ladder (3 → 10 → 15 → 20 Slots)</strong></summary>
+<summary><strong>Progressive Custom EQ Preset Quota Ladder (3 â†’ 10 â†’ 15 â†’ 20 Slots)</strong></summary>
 
 <br />
 
